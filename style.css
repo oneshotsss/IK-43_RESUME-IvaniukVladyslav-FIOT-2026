@@ -1,0 +1,124 @@
+/* ===== Резюме: стилі ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #2d3436;
+  background: #dfe6e9;
+  padding: 30px 10px;
+}
+
+a { color: inherit; }
+
+.resume {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+  overflow: hidden;            /* очищення float */
+}
+
+/* ліва колонка — плаваючий блок */
+.sidebar {
+  float: left;
+  width: 32%;
+  min-height: 100%;
+  padding: 30px 24px;
+  background: #2d3e50;
+  color: #ecf0f1;
+}
+.main {
+  margin-left: 32%;
+  padding: 30px 36px;
+}
+
+.avatar {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  border: 4px solid #f39c12;
+  object-fit: cover;
+  background: #fff;
+}
+
+#name {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 28px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.position {
+  text-align: center;
+  color: #f39c12;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.side-title {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 22px 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #f39c12;
+}
+
+.sidebar ul { list-style: none; }
+.sidebar li { margin-bottom: 8px; font-size: 14px; }
+.icon { display: inline-block; width: 20px; color: #f39c12; }
+
+.bar {
+  display: block;
+  height: 6px;
+  margin-top: 4px;
+  background: #4b6175;
+  border-radius: 3px;
+}
+.bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #f39c12, #f1c40f);
+  border-radius: 3px;
+}
+
+.title {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 20px;
+  color: #2d3e50;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  padding-left: 10px;
+  border-left: 5px solid #f39c12;
+}
+.block { margin-bottom: 26px; }
+
+.item { margin-bottom: 16px; }
+.item__head { overflow: hidden; }
+.item__head h3 { float: left; font-size: 16px; }
+.date {
+  float: right;
+  font-size: 13px;
+  color: #fff;
+  background: #2d3e50;
+  padding: 1px 10px;
+  border-radius: 10px;
+}
+.item__sub { font-style: italic; color: #7f8c8d; margin-bottom: 4px; }
+.main ul { padding-left: 20px; }
+.main li::marker { color: #f39c12; }
+
+.tags span {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 4px 12px;
+  border: 1px solid #2d3e50;
+  border-radius: 14px;
+  font-size: 13px;
+  transition: background .2s, color .2s;
+}
+.tags span:hover { background: #2d3e50; color: #fff; }
